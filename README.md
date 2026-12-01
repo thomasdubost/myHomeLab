@@ -32,6 +32,7 @@ Ce schéma est indicatif : il ne détaille pas les règles réseau ni la configu
 
 Sécurité et confidentialité oblige!
 
+```
 Ce dépôt ne contient pas de fichiers de configuration, il est seulement indicatif.
 
 À propos
