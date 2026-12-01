@@ -29,7 +29,10 @@ Internet
                  ├── Immich
                  └── Pi-hole
 Ce schéma est indicatif : il ne détaille pas les règles réseau ni la configuration interne du serveur.
-Sécurité et confidentialité
-Ce dépôt ne contient pas de fichiers de configuration réels, d’identifiants ou de données personnelles. Les noms de domaine, adresses IP, clés et jetons sont volontairement omis.
+
+Sécurité et confidentialité oblige!
+
+Ce dépôt ne contient pas de fichiers de configuration, il est seulement indicatif.
+
 À propos
-Ce projet évolue au fil de mes expérimentations. Je pourrai y ajouter des informations non sensibles sur les choix techniques, la maintenance et les améliorations apportées au homelab.
+Ce projet évolue au fil de mes expérimentations. Je vais assurément enrichir cette page dans un futur proche.
