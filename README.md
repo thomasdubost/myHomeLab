@@ -1,12 +1,12 @@
 # Homelab — services auto-hébergés
 
-Je fais tourner plusieurs services personnels sur un serveur équipé de **ZimaOS**. Ce homelab me permet de découvrir l’hébergement de services, leur configuration et leur maintenance.
+Je fais tourner plusieurs services personnels sur un serveur équipé de **ZimaOS**. Ce homelab me permet de découvrir l’hébergement de services a des fins personnels.
 
 ## Services hébergés
 
 - **Serveur Minecraft** — hébergement d’un serveur de jeu.
 - **Cloudflare Tunnel** — accès distant à certains services sans exposer directement le serveur.
-- **Immich** — gestion et consultation de ma photothèque personnelle.
+- **Immich** — gestion et consultation de mes photos et vidéos.
 - **Pi-hole** — filtrage DNS et blocage de domaines indésirables sur le réseau.
 
 ## Compétences explorées
